@@ -6,46 +6,11 @@
     <atom:link href="https://dirkdepre.github.io/dirkdepre-blog/rss-substack-backfill.xml" rel="self" type="application/rss+xml" />
     <description>Historical essays from blog.dirkdepre.net ready for one-time Substack RSS import.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:32:08 GMT</lastBuildDate>
-    <item>
-      <title>The Complexity Trap</title>
-      <link>https://blog.dirkdepre.net/?post=the-complexity-trap</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=the-complexity-trap</guid>
-      <pubDate>Fri, 19 Dec 2025 09:00:00 GMT</pubDate>
-      <dc:creator>Dirk Depré</dc:creator>
-      <category>Leadership</category>
-      <category>A(i)gile</category>
-      <category>Cultural Evolution</category>
-      <media:content url="https://dirkdepre.github.io/dirkdepre-blog/assets/posts/the-complexity-trap/hero.jpg" medium="image" />
-      <description>People add complexity to avoid uncomfortable truths. When organisations blame Agile for too many meetings, the real mess almost always lives in leadership misalignment.</description>
-      <content:encoded><![CDATA[<figure><img src="https://dirkdepre.github.io/dirkdepre-blog/assets/posts/the-complexity-trap/hero.jpg" alt="The Complexity Trap" /></figure>
-<p>People love adding drama to simple truths. Recently, I saw a short video from Mark Manson in which he explains how humans add complexity when they want to break up. The &quot;I don't want to be with you anymore&quot; becomes a 30-minute monologue about childhood, attachment styles and the neighbour's dog. This video got me thinking and it feels that work in tech isn't any different from that. Organisations do the same thing with Agile. Instead of saying &quot;we are not aligned, we don't know what we want and we are scared&quot;, they say: &quot;Agile is expensive, there are too many meetings and we should cut that.&quot; The story gets bloated so nobody has to face the uncomfortable, simple sentence underneath.</p>
-<h2>People adding complexity</h2>
-<p>How well intended it might be, it is people who add complexity so they can avoid pain. A clean sentence like &quot;this is not working&quot; forces responsibility. As a consequence we quietly dodge the real issue through a long explanation that gives the illusion of control, nuance and rationality. In organisations that sounds like: &quot;Our context and culture is unique, that is why we need our own hybrid four-speed lean-agile-Spotify-LeSS-but-SAFe matrix concept.&quot; Or another excuse could sound like: &quot;We tried Agile, but with everything happening in the market, our people aren't ready. We are just too different from the rest.&quot; If you read into this; who am I to say that it isn't true. However... really? Are you really that different? It feels like intellectual camouflage. The painful truth is usually simpler: Leaders are not aligned on vision, priorities are unclear and change every week, teams are asked to move fast in ten different directions at once and no one wants to admit that the operating model is incoherent at the top. The good news is that there is a solution for that. Add complexity like new labels, new frameworks, new terms... because saying &quot;we as leaders don't agree&quot; is a lot harder than buying another model from an expensive consultancy company that based their ideas directly on the key words added in an AI tool.</p>
-<h2>Economic Pressure and Radical Saving</h2>
-<p>Now add a tough economic climate on top. Suddenly every euro is questioned, and the loudest, most visible cost is people in meetings not being productive apparently. Line by line, the story goes: &quot;we have too many meetings&quot;, &quot;coaches are expensive&quot;, &quot;people spend more time talking than doing&quot;, &quot;we could save a lot if we cut this Agile overhead&quot;. Let us be honest, it does sound reasonable on the surface. But here's the thing, it is the same &quot;break up&quot; logic that Manson explained: blame something concrete and near (all the meetings), instead of dealing with the deeper discomfort of not knowing where the ship is going.</p>
-<p>Radical saving is attractive because it is measurable (fewer meetings, fewer roles and fewer voices), it feels decisive (we control the situation) and it avoids confronting leadership behaviour (leaders must be strong, right?). Yet the core problem still remains misalignment. Cost-cutting on the feedback loops is like saving money on brakes because the car is already going downhill. You will save... until you crash.</p>
-<h2>Real misalignment lives with leaders</h2>
-<p>Every strategy work that I facilitated revealed the same pattern at the beginning of the session. I typically started those sessions with asking 5 simple questions:</p>
-<ul><li>What is the vision of this organisation? Write it down in silence in your own words.</li><li>What is the organisation's mission? Write it down in silence in your own words.</li><li>What is the highest priority for the next 6 to 12 months? Write it down in silence and explain in your own words.</li><li>What values guide the behaviour here?</li><li>How do you know if you are winning?</li></ul>
-<p>Now... listen when everybody reveals their view on the organisation. You don't get one story, but you get 10 different stories: market share, employee engagement, innovation for the future, business as usual to stay predictable, cost optimization... And while I then see a lot of nodding heads, they are not saying the same things. They are not aligned. And this is then where the complexity starts. Teams receive mixed signals, middle management juggle conflicting expectations, priorities change depending on who shouts the loudest that week, metrics fight each other instead of reinforcing one coherent direction.</p>
-<p>So when people complain about &quot;Agile not working&quot;, it's almost never because Daily Scrums exist. It is because teams are trying to be empirical in a system where leaders are not even aligned on what &quot;good&quot; looks like. Misalignment at the top breeds chaos at the bottom. And then the chaos gets blamed on the framework. It sounds a lot like the break up story you once invented, no?</p>
-<h2>Why all those meetings actually matter</h2>
-<p>Agile ceremonies are not spiritual rituals invented to keep consultants busy. They are deliberate pauses to do three things:</p>
-<ul><li>Inspect reality</li><li>Adapt direction</li><li>Re-align people.</li></ul>
-<p>Planning, reviews, stand-ups, retrospectives are not nice-to-have when uncertainty is high. They are the only thing between working with reality and wishful thinking. In disruptive times, markets move faster than your annual budget cycle, customer behaviour shifts faster than your org chart, tech and competition don't wait for your steering committees. So you either talk more frequently with intent to check your hypotheses, or you make big yearly bets and pray.</p>
-<p>We can do better on those meetings, because those meetings become waste when there is no clear purpose in the conversation, leadership doesn't show up, no decision or experiment or learning is the outcome. It means that the problem is not the amount of conversations, the problem is the low-quality conversations. High quality looks like exposing misalignment early, turning assumptions into hypotheses, creating short feedback loops to test the hypotheses, and giving teams the information and context they need to act and execute with autonomy.</p>
-<p>If you cut meeting time in the name of efficiency, it is like turning off the headlights because you want to go faster at night.</p>
-<h2>Remove complexity by guidance</h2>
-<p>The goal is to remove complexity while keeping your ability to adapt. You don't do that by cutting ceremonies. You do this by upgrading leadership and sharpening guidance. That means a single and coherent story at the top, turning wishlists into actual hypotheses, using ceremonies as guidance, not theatre, simplifying the rules and increasing principles. Embrace radical honesty (radical candor) over polite stories.</p>
-<p>People add complexity to dodge discomfort. Today we see that the economic pressure pushes leaders to grab for visible and simple cuts. But the real mess lives in leadership misalignment, not in the Agile toolkit. &quot;All those meetings&quot; only become waste when they are empty. When they are used to give guidance, test hypotheses, align on reality, they are the cheapest insurance you have in your organisation. The work should never be about killing the ceremonies, the work is to have the guts to use them for what they were meant for: facing what is true together and deciding what to do next. Just leave out the comforting bullshit.</p>
-<hr />
-<p><em>Originally published on <a href="https://blog.dirkdepre.net/?post=the-complexity-trap">blog.dirkdepre.net</a>. Ook beschikbaar in het Nederlands op <a href="https://blog.dirkdepre.net/?post=the-complexity-trap&amp;lang=nl-BE">blog.dirkdepre.net</a>.</em></p>]]></content:encoded>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 22:35:03 GMT</lastBuildDate>
     <item>
       <title>Seekers and Finders</title>
-      <link>https://blog.dirkdepre.net/?post=seekers-and-finders</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=seekers-and-finders</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/seekers-and-finders/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/seekers-and-finders/</guid>
       <pubDate>Tue, 28 Oct 2025 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Cultural Evolution</category>
@@ -76,8 +41,8 @@
     </item>
     <item>
       <title>Unity through Availability</title>
-      <link>https://blog.dirkdepre.net/?post=unity-through-availability</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=unity-through-availability</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/unity-through-availability/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/unity-through-availability/</guid>
       <pubDate>Wed, 08 Oct 2025 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -94,8 +59,8 @@
     </item>
     <item>
       <title>Empirical in heart, algorithmic by hands.</title>
-      <link>https://blog.dirkdepre.net/?post=empirical-in-heart-algorithmic-by-hands</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=empirical-in-heart-algorithmic-by-hands</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/empirical-in-heart-algorithmic-by-hands/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/empirical-in-heart-algorithmic-by-hands/</guid>
       <pubDate>Mon, 04 Aug 2025 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -129,8 +94,8 @@
     </item>
     <item>
       <title>The Rise of the Elbow</title>
-      <link>https://blog.dirkdepre.net/?post=the-rise-of-the-elbow</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=the-rise-of-the-elbow</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/the-rise-of-the-elbow/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/the-rise-of-the-elbow/</guid>
       <pubDate>Fri, 27 Jun 2025 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -159,8 +124,8 @@
     </item>
     <item>
       <title>We are uncovering better ways of ...</title>
-      <link>https://blog.dirkdepre.net/?post=we-are-uncovering-better-ways-of</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=we-are-uncovering-better-ways-of</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/we-are-uncovering-better-ways-of/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/we-are-uncovering-better-ways-of/</guid>
       <pubDate>Thu, 22 May 2025 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -196,8 +161,8 @@
     </item>
     <item>
       <title>Embracing 50 shades of grey: An Agile philosophical contemplation</title>
-      <link>https://blog.dirkdepre.net/?post=embracing-50-shades-of-grey</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=embracing-50-shades-of-grey</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/embracing-50-shades-of-grey/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/embracing-50-shades-of-grey/</guid>
       <pubDate>Fri, 02 Aug 2024 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -225,8 +190,8 @@
     </item>
     <item>
       <title>Overcome and see opportunities</title>
-      <link>https://blog.dirkdepre.net/?post=overcome-and-see-opportunities</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=overcome-and-see-opportunities</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/overcome-and-see-opportunities/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/overcome-and-see-opportunities/</guid>
       <pubDate>Fri, 15 Sep 2023 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -250,8 +215,8 @@
     </item>
     <item>
       <title>Creating space for possibilities</title>
-      <link>https://blog.dirkdepre.net/?post=creating-space-for-possibilities</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=creating-space-for-possibilities</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/creating-space-for-possibilities/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/creating-space-for-possibilities/</guid>
       <pubDate>Wed, 22 Mar 2023 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -281,8 +246,8 @@
     </item>
     <item>
       <title>Boots on the ground: team performance foundations</title>
-      <link>https://blog.dirkdepre.net/?post=boots-on-the-ground-team-performance-foundations</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=boots-on-the-ground-team-performance-foundations</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/boots-on-the-ground-team-performance-foundations/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/boots-on-the-ground-team-performance-foundations/</guid>
       <pubDate>Tue, 22 Nov 2022 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Teams</category>
@@ -302,8 +267,8 @@
     </item>
     <item>
       <title>Boots on the ground: The power of visualising work</title>
-      <link>https://blog.dirkdepre.net/?post=boots-on-the-ground-the-power-of-visualising-work</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=boots-on-the-ground-the-power-of-visualising-work</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/boots-on-the-ground-the-power-of-visualising-work/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/boots-on-the-ground-the-power-of-visualising-work/</guid>
       <pubDate>Fri, 14 Oct 2022 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -337,8 +302,8 @@
     </item>
     <item>
       <title>Boots on the Ground: Doing the hard work and Limit work in progress</title>
-      <link>https://blog.dirkdepre.net/?post=boots-on-the-ground-doing-the-hard-work-and-limit</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=boots-on-the-ground-doing-the-hard-work-and-limit</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/boots-on-the-ground-doing-the-hard-work-and-limit/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/boots-on-the-ground-doing-the-hard-work-and-limit/</guid>
       <pubDate>Fri, 14 Oct 2022 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -365,8 +330,8 @@
     </item>
     <item>
       <title>You, causing harm by reacting to ...</title>
-      <link>https://blog.dirkdepre.net/?post=you-causing-harm-by-reacting-to</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=you-causing-harm-by-reacting-to</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/you-causing-harm-by-reacting-to/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/you-causing-harm-by-reacting-to/</guid>
       <pubDate>Thu, 01 Sep 2022 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -380,8 +345,8 @@
     </item>
     <item>
       <title>Boots on the Ground: Hyper alignment in scaling complexity</title>
-      <link>https://blog.dirkdepre.net/?post=boots-on-the-ground-hyper-alignment-in-scaling-complexity</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=boots-on-the-ground-hyper-alignment-in-scaling-complexity</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/boots-on-the-ground-hyper-alignment-in-scaling-complexity/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/boots-on-the-ground-hyper-alignment-in-scaling-complexity/</guid>
       <pubDate>Thu, 01 Sep 2022 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -398,8 +363,8 @@
     </item>
     <item>
       <title>Creating a plan for your teams: A3 model</title>
-      <link>https://blog.dirkdepre.net/?post=creating-a-plan-for-your-teams</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=creating-a-plan-for-your-teams</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/creating-a-plan-for-your-teams/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/creating-a-plan-for-your-teams/</guid>
       <pubDate>Fri, 15 Apr 2022 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -423,8 +388,8 @@
     </item>
     <item>
       <title>Surfing the perfect wave</title>
-      <link>https://blog.dirkdepre.net/?post=surfing-the-perfect-wave</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=surfing-the-perfect-wave</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/surfing-the-perfect-wave/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/surfing-the-perfect-wave/</guid>
       <pubDate>Fri, 21 Jan 2022 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -464,8 +429,8 @@
     </item>
     <item>
       <title>Stop carrying all those bricks</title>
-      <link>https://blog.dirkdepre.net/?post=stop-carrying-all-those-bricks</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=stop-carrying-all-those-bricks</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/stop-carrying-all-those-bricks/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/stop-carrying-all-those-bricks/</guid>
       <pubDate>Tue, 04 Jan 2022 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -494,8 +459,8 @@
     </item>
     <item>
       <title>Get Up, Stand Up, Move Forward</title>
-      <link>https://blog.dirkdepre.net/?post=get-up-stand-stand-up-move-forward</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=get-up-stand-stand-up-move-forward</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/get-up-stand-stand-up-move-forward/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/get-up-stand-stand-up-move-forward/</guid>
       <pubDate>Wed, 08 Sep 2021 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -520,8 +485,8 @@
     </item>
     <item>
       <title>Silenzio, Bruno</title>
-      <link>https://blog.dirkdepre.net/?post=silenzio-bruno</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=silenzio-bruno</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/silenzio-bruno/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/silenzio-bruno/</guid>
       <pubDate>Sun, 01 Aug 2021 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -555,8 +520,8 @@
     </item>
     <item>
       <title>A Healthy Product Backlog</title>
-      <link>https://blog.dirkdepre.net/?post=a-healthy-product-backlog</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=a-healthy-product-backlog</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/a-healthy-product-backlog/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/a-healthy-product-backlog/</guid>
       <pubDate>Wed, 12 May 2021 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -581,8 +546,8 @@
     </item>
     <item>
       <title>Pancakes and an Empirical Mindset</title>
-      <link>https://blog.dirkdepre.net/?post=pancakes-and-an-empirical-mindset</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=pancakes-and-an-empirical-mindset</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/pancakes-and-an-empirical-mindset/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/pancakes-and-an-empirical-mindset/</guid>
       <pubDate>Fri, 30 Apr 2021 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -604,8 +569,8 @@
     </item>
     <item>
       <title>Stop Shooting Faster Than Your Shadow</title>
-      <link>https://blog.dirkdepre.net/?post=stop-shooting-faster-than-your-shadow</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=stop-shooting-faster-than-your-shadow</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/stop-shooting-faster-than-your-shadow/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/stop-shooting-faster-than-your-shadow/</guid>
       <pubDate>Fri, 26 Mar 2021 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Product Ownership</category>
@@ -633,8 +598,8 @@
     </item>
     <item>
       <title>Greenlights</title>
-      <link>https://blog.dirkdepre.net/?post=greenlights</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=greenlights</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/greenlights/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/greenlights/</guid>
       <pubDate>Mon, 15 Mar 2021 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -664,8 +629,8 @@
     </item>
     <item>
       <title>Heart of the Lion</title>
-      <link>https://blog.dirkdepre.net/?post=heart-of-the-lion</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=heart-of-the-lion</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/heart-of-the-lion/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/heart-of-the-lion/</guid>
       <pubDate>Tue, 02 Mar 2021 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -687,8 +652,8 @@
     </item>
     <item>
       <title>Nurturing a Team&apos;s Spontaneity and Unpredictability: Self-Organisation</title>
-      <link>https://blog.dirkdepre.net/?post=nurturing-teams-spontaneity-and-unpredictability-self-organisation</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=nurturing-teams-spontaneity-and-unpredictability-self-organisation</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/nurturing-teams-spontaneity-and-unpredictability-self-organisation/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/nurturing-teams-spontaneity-and-unpredictability-self-organisation/</guid>
       <pubDate>Fri, 08 Jan 2021 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Teams</category>
@@ -730,8 +695,8 @@
     </item>
     <item>
       <title>A story about empowerment: self-organizing team day</title>
-      <link>https://blog.dirkdepre.net/?post=a-story-about-empowerment-self-organizing-team-day</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=a-story-about-empowerment-self-organizing-team-day</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/a-story-about-empowerment-self-organizing-team-day/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/a-story-about-empowerment-self-organizing-team-day/</guid>
       <pubDate>Thu, 13 Aug 2020 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Teams</category>
@@ -758,8 +723,8 @@
     </item>
     <item>
       <title>How new possibilities and balance arise from triangles</title>
-      <link>https://blog.dirkdepre.net/?post=how-new-possibilities-and-balance-arise-from-triangles</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=how-new-possibilities-and-balance-arise-from-triangles</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/how-new-possibilities-and-balance-arise-from-triangles/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/how-new-possibilities-and-balance-arise-from-triangles/</guid>
       <pubDate>Thu, 30 Jul 2020 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -798,8 +763,8 @@
     </item>
     <item>
       <title>Behaviour drives change</title>
-      <link>https://blog.dirkdepre.net/?post=behaviour-drives-change</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=behaviour-drives-change</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/behaviour-drives-change/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/behaviour-drives-change/</guid>
       <pubDate>Sat, 27 Jun 2020 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Cultural Evolution</category>
@@ -824,8 +789,8 @@
     </item>
     <item>
       <title>Throw in some slack and focus better</title>
-      <link>https://blog.dirkdepre.net/?post=throw-in-some-slack-and-focus-better</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=throw-in-some-slack-and-focus-better</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/throw-in-some-slack-and-focus-better/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/throw-in-some-slack-and-focus-better/</guid>
       <pubDate>Fri, 27 Mar 2020 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>A(i)gile</category>
@@ -855,8 +820,8 @@
     </item>
     <item>
       <title>Be the inspiration, be the influencer</title>
-      <link>https://blog.dirkdepre.net/?post=be-the-inspiration-be-the-influencer</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=be-the-inspiration-be-the-influencer</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/be-the-inspiration-be-the-influencer/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/be-the-inspiration-be-the-influencer/</guid>
       <pubDate>Mon, 02 Mar 2020 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Cultural Evolution</category>
@@ -883,8 +848,8 @@
     </item>
     <item>
       <title>Gain something better than you have now</title>
-      <link>https://blog.dirkdepre.net/?post=gain-something-better-than-you-have-now</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=gain-something-better-than-you-have-now</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/gain-something-better-than-you-have-now/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/gain-something-better-than-you-have-now/</guid>
       <pubDate>Wed, 05 Feb 2020 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -908,8 +873,8 @@
     </item>
     <item>
       <title>Great expectations of leadership</title>
-      <link>https://blog.dirkdepre.net/?post=great-expectations-of-leadership</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=great-expectations-of-leadership</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/great-expectations-of-leadership/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/great-expectations-of-leadership/</guid>
       <pubDate>Fri, 27 Dec 2019 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -940,8 +905,8 @@
     </item>
     <item>
       <title>A word about balance</title>
-      <link>https://blog.dirkdepre.net/?post=a-word-about-balance</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=a-word-about-balance</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/a-word-about-balance/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/a-word-about-balance/</guid>
       <pubDate>Wed, 18 Dec 2019 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Balance</category>
@@ -971,8 +936,8 @@
     </item>
     <item>
       <title>The undeniable force of values and beliefs</title>
-      <link>https://blog.dirkdepre.net/?post=the-undeniable-force-of-values-and-beliefs</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=the-undeniable-force-of-values-and-beliefs</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/the-undeniable-force-of-values-and-beliefs/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/the-undeniable-force-of-values-and-beliefs/</guid>
       <pubDate>Fri, 06 Dec 2019 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Cultural Evolution</category>
@@ -996,8 +961,8 @@
     </item>
     <item>
       <title>How Kata boost your Agile Culture</title>
-      <link>https://blog.dirkdepre.net/?post=how-kata-boost-your-agile-culture</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=how-kata-boost-your-agile-culture</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/how-kata-boost-your-agile-culture/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/how-kata-boost-your-agile-culture/</guid>
       <pubDate>Sun, 10 Nov 2019 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Agile</category>
@@ -1037,8 +1002,8 @@
     </item>
     <item>
       <title>Grow sustainable organisations</title>
-      <link>https://blog.dirkdepre.net/?post=grow-sustainable-organisations</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=grow-sustainable-organisations</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/grow-sustainable-organisations/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/grow-sustainable-organisations/</guid>
       <pubDate>Fri, 18 Oct 2019 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Cultural Evolution</category>
@@ -1084,8 +1049,8 @@
     </item>
     <item>
       <title>You need renegades</title>
-      <link>https://blog.dirkdepre.net/?post=you-need-renegades</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=you-need-renegades</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/you-need-renegades/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/you-need-renegades/</guid>
       <pubDate>Wed, 14 Aug 2019 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -1108,8 +1073,8 @@
     </item>
     <item>
       <title>Build a culture of amazement</title>
-      <link>https://blog.dirkdepre.net/?post=build-a-culture-of-amazement</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=build-a-culture-of-amazement</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/build-a-culture-of-amazement/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/build-a-culture-of-amazement/</guid>
       <pubDate>Wed, 03 Jul 2019 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Leadership</category>
@@ -1136,8 +1101,8 @@
     </item>
     <item>
       <title>Building strong communities</title>
-      <link>https://blog.dirkdepre.net/?post=building-strong-communities</link>
-      <guid isPermaLink="true">https://blog.dirkdepre.net/?post=building-strong-communities</guid>
+      <link>https://dirkdepre.github.io/dirkdepre-blog/p/building-strong-communities/</link>
+      <guid isPermaLink="true">https://dirkdepre.github.io/dirkdepre-blog/p/building-strong-communities/</guid>
       <pubDate>Wed, 27 Mar 2019 09:00:00 GMT</pubDate>
       <dc:creator>Dirk Depré</dc:creator>
       <category>Communities</category>
